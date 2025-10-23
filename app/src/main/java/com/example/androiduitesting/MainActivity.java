@@ -31,7 +31,7 @@ public class MainActivity extends AppCompatActivity {
 
         cityList = findViewById(R.id.city_list);
 
-        String []cities ={"Edmonton", "Vancouver", "Moscow", "Sydney", "Berlin", "Vienna", "Tokyo", "Beijing", "Osaka", "New Delhi"};
+        String []cities ={"Edmonton", "Vancouver", "Sydney", "Berlin", "Vienna","Beijing","New York"};
 
         dataList = new ArrayList<>();
 

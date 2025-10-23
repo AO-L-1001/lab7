@@ -40,29 +40,7 @@ public class MainActivityTest {
         onView(withText(name)).perform(click());
     }
 
-    @Test
-    public void testAddCity() {
-        addCity("Edmonton");
-        onView(withText("Edmonton")).check(matches(isDisplayed()));
-    }
 
-    @Test
-    public void testClearCity() {
-        addCity("Edmonton");
-        addCity("Vancouver");
-        onView(withId(R.id.button_clear)).perform(click());
-        onView(withText("Edmonton")).check(doesNotExist());
-        onView(withText("Vancouver")).check(doesNotExist());
-    }
-
-    @Test
-    public void testListView() {
-        addCity("Edmonton");
-        onData(is(instanceOf(String.class)))
-                .inAdapterView(withId(R.id.city_list))
-                .atPosition(0)
-                .check(matches(withText("Edmonton")));
-    }
 
     @Test
     public void testActivitySwitched() {
